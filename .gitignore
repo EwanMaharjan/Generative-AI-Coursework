@@ -227,3 +227,4 @@ generated_images/
 promptengineering_outputs/
 data/
 cat_lora_train/
+fine_tuned_model_gen_images/
