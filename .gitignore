@@ -228,3 +228,5 @@ promptengineering_outputs/
 data/
 cat_lora_train/
 fine_tuned_model_gen_images/
+stablediffusion_cat_lora/
+stablediffusion_cat_lora_ep3_lr0.0001/
